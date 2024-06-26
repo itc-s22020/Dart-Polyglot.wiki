@@ -8,12 +8,20 @@
 - flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
 
 ## 2. 機能
-- カバーファイルとファイルを受取その2つの要素をもつ**ポリグロットファイル**を作成
+- カバーファイルとファイルを受取その2つの要素をもつポリグロットファイルを作成
 - ファイルに含まれるデータ構造の抽出
 - データ構造からファイルを構築
+- png用のテーブル式[crc32](https://github.com/itc-s22020/Dart-Polyglot/blob/main/lib/crc32.dart) (巡回冗長検査アルゴリズム)
+- jpeg用の[マーカーネーム識別](https://github.com/itc-s22020/Dart-Polyglot/blob/main/lib/jpeg/jpeg_marker_name.dart)
 
-対応ファイル形式
-| TH | TH |
-| ---- | ---- |
-| TD | TD |
-| TD | TD |
+
+## 3. 対応ファイル形式
+- ⭕ 対応済
+- ❌ 対応予定
+
+| 拡張子 | 対応 | 手法 |
+| :-: | :-: | --- | 
+| png | ⭕  |IDATチャンク内にデータを含める|
+| jpeg| ⭕  |APP15マーカーにデータを含める|
+| gif | ❌  | 未定 |
+| pdf | ❌ | 未定 |
