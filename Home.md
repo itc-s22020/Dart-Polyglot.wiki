@@ -5,7 +5,7 @@
 
 
 ## 1. 目的
-flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
+- flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
 
 ## 2. 機能
 - カバーファイルとファイルを受取その2つの要素をもつ**ポリグロットファイル**を作成
