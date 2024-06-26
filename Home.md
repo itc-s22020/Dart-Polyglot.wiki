@@ -27,7 +27,7 @@
 | pdf | ❌ | 未定 |
 
 ## 4. パッケージ構造
-- ### 4.1 lib
+- ### lib
 ```
 ├── lib
 :   ├── jpeg
@@ -40,4 +40,26 @@
     |   ├── png_encode_chunks.dart
     |   ├── png_extract_chunks.dart
     :   └── png_polyglot.dart
+```
+
+- ### test
+```
+├── test
+:   ├── res
+    │   └── test.zip
+    ├── jpeg
+    │   ├── jpeg_encode_test.dart
+    │   ├── jpeg_polyglot_test.dart
+    │   ├── jpeg_segments_test.dart
+    │   └── res
+    │       ├── default.jpg
+    │       └── polyglot_test.jpg
+    ├── png
+    │   ├── png_chunks_test.dart
+    │   ├── png_clean_test.dart
+    │   ├── png_polyglot_test.dart
+    │   └── res
+    │       ├── cleaned.png
+    │       ├── default.png
+    :       └── polyglot_test.png
 ```
