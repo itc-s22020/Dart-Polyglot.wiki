@@ -27,9 +27,17 @@
 | pdf | ❌ | 未定 |
 
 ## 4. パッケージ構造
-<pre>
-.
-├── xxx
-├── xxx
-└── README.md
-</pre>
+- ### 4.1 lib
+```
+├── lib
+:   ├── jpeg
+    │   ├── jpeg_encode_segments.dart
+    │   ├── jpeg_extract_segments.dart
+    │   ├── jpeg_marker_name.dart
+    │   └── jpeg_polyglot.dart
+    ├── png
+    |   ├── png_clean_chunks.dart
+    |   ├── png_encode_chunks.dart
+    |   ├── png_extract_chunks.dart
+    :   └── png_polyglot.dart
+```
