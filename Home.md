@@ -4,10 +4,11 @@
 > 対応しているファイル形式でもデータ構造によっては想定外の不具合で作成できない可能性があります
 
 
-## 1. 目的
-- flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
+## 1. About
+Flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
 
-## 2. 機能
+
+## 2. Usage
 - カバーファイルとファイルを受取その2つの要素をもつポリグロットファイルを作成
 - ファイルに含まれるデータ構造の抽出
 - データ構造からファイルを構築
@@ -17,7 +18,7 @@
 #### パッケージの使用法は[Usage Page](https://github.com/itc-s22020/Dart-Polyglot/wiki/Usage)で確認できます。
 
 
-## 3. 対応ファイル形式
+## 3. Support
 - ⭕ 対応済
 - ❌ 対応予定
 
@@ -28,7 +29,7 @@
 | mp4 | ❌  | 未定 |
 | mp3 | ❌ | 未定 |
 
-## 4. パッケージ構造
+## 4. Structure　
 - ### lib
 ```
 ├── lib
