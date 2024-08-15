@@ -7,6 +7,7 @@
 ## 1. About
 Flutterで**ポリグロットファイル**の作成を行う為に作成 ([polyGraphy](https://github.com/itc-s22020/Flutter-PolyGraphy/wiki))
 
+より多くのプラットフォームに対応するためにDartのみでコードを構成
 
 ## 2. Usage
 - カバーファイルとファイルを受取その2つの要素をもつポリグロットファイルを作成
