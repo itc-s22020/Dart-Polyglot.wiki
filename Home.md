@@ -15,7 +15,7 @@ Flutterで**ポリグロットファイル**の作成を行う為に作成 ([pol
 - png用のテーブル式[crc32](https://github.com/itc-s22020/Dart-Polyglot/blob/main/lib/crc32.dart) (巡回冗長検査アルゴリズム)
 - jpeg用の[マーカーネーム識別](https://github.com/itc-s22020/Dart-Polyglot/blob/main/lib/jpeg/jpeg_marker_name.dart)
 
-#### パッケージの使用法は[Usage Page](https://github.com/itc-s22020/Dart-Polyglot/wiki/Usage)で確認できます。
+#### 詳細なパッケージの使用法は[Usage Page](https://github.com/itc-s22020/Dart-Polyglot/wiki/Usage)で確認できます。
 
 
 ## 3. Support
